@@ -2,12 +2,9 @@ services:
   - type: web
     name: moa-agents-workspace
     runtime: docker
+    plan: free
     dockerfilePath: ./Dockerfile
     healthCheckPath: /health
-    disk:
-      name: moa-sqlite-data
-      mountPath: /data
-      sizeGB: 1
     envVars:
       - key: APP_ENV
         value: production
@@ -18,7 +15,7 @@ services:
       - key: PANELIST_1_PROVIDER
         value: gemini
       - key: PANELIST_1_MODEL
-        value: gemini-3.5-flash-lite
+        value: gemini-flash-lite-latest
       - key: PANELIST_2_PROVIDER
         value: gemini
       - key: PANELIST_2_MODEL
@@ -26,15 +23,14 @@ services:
       - key: PANELIST_3_PROVIDER
         value: gemini
       - key: PANELIST_3_MODEL
-        value: gemini-flash-lite-latest
+        value: gemini-3.5-flash-lite
       - key: AGGREGATOR_PROVIDER
         value: gemini
       - key: AGGREGATOR_MODEL
-        value: gemini-3.1-flash-lite
+        value: gemini-flash-lite-latest
       - key: GEMINI_API_KEY
         sync: false
       - key: OPENAI_API_KEY
         sync: false
       - key: DEEPSEEK_API_KEY
         sync: false
-
