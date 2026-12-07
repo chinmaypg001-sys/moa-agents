@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050506" />
+      <stop offset="50%" stop-color="#0c0a09" />
+      <stop offset="100%" stop-color="#050506" />
+    </linearGradient>
+
+    <radialGradient id="orb-orange" cx="22%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.62" />
+      <stop offset="55%" stop-color="#ea580c" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-amber" cx="78%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.48" />
+      <stop offset="55%" stop-color="#c2410c" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#c2410c" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-white" cx="62%" cy="82%" r="42%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#f97316" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="ribbon-1" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0" />
+      <stop offset="35%" stop-color="#f97316" stop-opacity="0.42" />
+      <stop offset="68%" stop-color="#fdba74" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="ribbon-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="45%" stop-color="#fb923c" stop-opacity="0.28" />
+      <stop offset="75%" stop-color="#ea580c" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+      <circle cx="0" cy="0" r="1.2" fill="rgba(251,146,60,0.28)" />
+    </pattern>
+
+    <filter id="soft-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="42" />
+    </filter>
+  </defs>
+
+  <rect width="1920" height="900" fill="url(#base)" />
+  <rect width="1920" height="900" fill="url(#grid)" />
+
+  <ellipse cx="420" cy="250" rx="680" ry="420" fill="url(#orb-orange)" />
+  <ellipse cx="1490" cy="200" rx="640" ry="400" fill="url(#orb-amber)" />
+  <ellipse cx="1210" cy="740" rx="640" ry="380" fill="url(#orb-white)" />
+
+  <g filter="url(#soft-blur)">
+    <path
+      d="M -120 680 C 320 420, 680 140, 1140 310 C 1480 435, 1690 210, 2040 80 L 2040 240 C 1690 360, 1460 560, 1100 440 C 670 295, 340 550, -120 790 Z"
+      fill="url(#ribbon-1)"
+    />
+    <path
+      d="M -100 180 C 380 340, 760 640, 1220 470 C 1560 345, 1740 580, 2040 670 L 2040 790 C 1710 690, 1520 480, 1190 590 C 740 740, 360 470, -100 310 Z"
+      fill="url(#ribbon-2)"
+    />
+  </g>
+
+  <!-- Subtle orange & white glass prism facets -->
+  <g opacity="0.26" stroke="rgba(255,255,255,0.22)" stroke-width="1">
+    <polygon points="150,120 420,40 340,260" fill="rgba(249,115,22,0.14)" />
+    <polygon points="1540,80 1840,180 1620,340" fill="rgba(255,255,255,0.08)" />
+    <polygon points="1340,640 1660,560 1520,820" fill="rgba(234,88,12,0.12)" />
+  </g>
+</svg>

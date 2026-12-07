@@ -1,0 +1,14 @@
+.git/
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+moa.db
+moa.db-shm
+moa.db-wal
+frontend/node_modules/
+frontend/dist/
+tests/
+piper_voices/
+
