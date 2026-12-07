@@ -30,7 +30,3 @@ services:
         value: gemini-flash-lite-latest
       - key: GEMINI_API_KEY
         sync: false
-      - key: OPENAI_API_KEY
-        sync: false
-      - key: DEEPSEEK_API_KEY
-        sync: false
